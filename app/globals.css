@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #231212;
+  background: #f4f4f4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top right, rgba(227, 226, 247, 0.75), transparent 34rem),
+    #f4f4f4;
+  color: #231212;
+  font-family: Satoshi, Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+a,
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: #e3e2f7;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes featured-carousel {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.featured-carousel-track {
+  animation: featured-carousel 42s linear infinite;
+}
+
+.featured-carousel-track:hover,
+.featured-carousel-track.is-paused {
+  animation-play-state: paused;
+}
