@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { CSSProperties } from "react";
 import { LightboxImage } from "@/components/LightboxImage";
@@ -313,6 +314,15 @@ export default function WorkDetailPage({ params }: WorkDetailPageProps) {
           </div>
         </section>
       )}
+
+      <div className="mt-16 flex justify-center border-t border-line pt-8">
+        <Link
+          href="/works"
+          className="rounded-full border border-ink px-6 py-3 text-sm uppercase tracking-[0.18em] text-ink transition hover:bg-ink hover:text-paper"
+        >
+          Back to works
+        </Link>
+      </div>
     </PageTransition>
   );
 }
